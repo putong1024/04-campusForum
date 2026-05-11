@@ -37,3 +37,13 @@ desktop.ini
 *.tmp
 upload/
 temp/
+
+# Documents & papers
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+
+# Large uploads
+uploads/
