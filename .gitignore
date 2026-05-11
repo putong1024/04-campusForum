@@ -1,0 +1,39 @@
+# Java / Spring Boot
+target/
+*.class
+*.jar
+*.war
+*.ear
+!.mvn/wrapper/maven-wrapper.jar
+logs/
+*.log
+*.tmp
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+
+# WeChat Mini Program
+node_modules/
+miniprogram_npm/
+dist/
+.env.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Upload / temp
+*.tmp
+upload/
+temp/
